@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanıtım Sayfası</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #111;
+        color: #fff;
+        text-align: center;
+    }
+
+    h2 {
+        margin: 40px 0 20px;
+        font-size: 2em;
+        color: #ffcc00;
+        text-shadow: 1px 1px 4px #fff;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin: 0 auto 50px;
+        max-width: 1200px;
+        padding: 0 20px;
+    }
+
+    .sponsor-box {
+        width: 200px;
+        height: 200px;
+        border-radius: 15px;
+        overflow: hidden;
+        cursor: pointer;
+        transition: transform 0.3s, box-shadow 0.3s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #222;
+    }
+
+    .sponsor-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .sponsor-box:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 20px #ffcc00, 0 0 40px #ffcc00;
+    }
+
+    @media (max-width: 1024px) {
+        .sponsor-box {
+            width: 45%;
+            height: 150px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .sponsor-box {
+            width: 90%;
+            height: 150px;
+        }
+    }
+
+    /* Sağ ve sol reklam alanları */
+    .side-ad {
+        position: fixed;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 120px;
+        height: 300px;
+        background-color: #444;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        writing-mode: vertical-rl;
+        text-align: center;
+        font-weight: bold;
+        border-radius: 10px;
+    }
+
+    .left-ad { left: 10px; }
+    .right-ad { right: 10px; }
+
+</style>
+</head>
+<body>
+
+<div class="left-ad">REKLAM</div>
+<div class="right-ad">REKLAM</div>
+
+<h2>ANA SPONSOR</h2>
+<div class="container">
+    <a href="https://link1.com" target="_blank" class="sponsor-box">
+        <img src="https://via.placeholder.com/200?text=Sponsor+1" alt="Sponsor 1">
+    </a>
+    <a href="https://link2.com" target="_blank" class="sponsor-box">
+        <img src="https://via.placeholder.com/200?text=Sponsor+2" alt="Sponsor 2">
+    </a>
+    <a href="https://link3.com" target="_blank" class="sponsor-box">
+        <img src="https://via.placeholder.com/200?text=Sponsor+3" alt="Sponsor 3">
+    </a>
+</div>
+
+<h2>VİP SPONSOR</h2>
+<div class="container">
+    <a href="https://link4.com" target="_blank" class="sponsor-box">
+        <img src="https://via.placeholder.com/200?text=VIP+1" alt="VIP 1">
+    </a>
+    <a href="https://link5.com" target="_blank" class="sponsor-box">
+        <img src="https://via.placeholder.com/200?text=VIP+2" alt="VIP 2">
+    </a>
+    <a href="https://link6.com" target="_blank" class="sponsor-box">
+        <img src="https://via.placeholder.com/200?text=VIP+3" alt="VIP 3">
+    </a>
+    <a href="https://link7.com" target="_blank" class="sponsor-box">
+        <img src="https://via.placeholder.com/200?text=VIP+4" alt="VIP 4">
+    </a>
+    <a href="https://link8.com" target="_blank" class="sponsor-box">
+        <img src="https://via.placeholder.com/200?text=VIP+5" alt="VIP 5">
+    </a>
+</div>
+
+</body>
+</html>
